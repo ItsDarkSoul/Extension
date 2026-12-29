@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "crest-themes.catppuccin-mocha",
+  "name": "Catppuccin Mocha",
+  "version": "1.0.0",
+  "publisher": "crest-themes",
+  "description": "Catppuccin Mocha dark theme for Crest IDE (VS Code compatible colors + tokenColors)",
+  "contributes": {
+    "themes": [
+      {
+        "id": "catppuccin-mocha",
+        "label": "Catppuccin Mocha",
+        "uiTheme": "dark",
+        "path": "./themes/catppuccin-mocha.json"
+      }
+    ]
+  }
+}
